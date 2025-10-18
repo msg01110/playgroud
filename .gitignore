@@ -1,0 +1,11 @@
+node_modules
+.dist
+.tmp
+dist
+.vite
+.DS_Store
+*.log
+*.lock
+.env
+.env.*
+!.env.example
